@@ -212,6 +212,7 @@ Full derivations, SQL and edge cases: [`docs/specs/fdq/`](docs/specs/fdq/). Ques
 | Q2, Q4–Q8 | Specified only | SQL and derivations in `docs/specs/fdq/`; no instantiator, no scorer |
 | Q3 CANARY | Undecided | Ground-truth method unresolved in its own spec |
 | Output-contract validation | Missing | A required `citations` field went missing and the step passed |
+| Test suite | Not published | Two legacy tests target a retired `chain/` layout; a new suite lands with v0.2 |
 | Out-of-scope citations | Reported, not failed | `invalid_count: 0` alongside six out-of-scope authorities |
 | K=10/K=5 packs | Never produced | Corpus supports 1,915 such units; both built units have one authority |
 | Sealing, preflight, 200 units | Not built | M1 definition of done published, unmet ([`docs/specs/mvp/`](docs/specs/mvp/)) |
@@ -250,8 +251,7 @@ Fixing 1–7 is the roadmap. Publishing them is the point of a research preview.
 git clone https://github.com/prophetto1/legal10-benchmark.git
 cd legal10-benchmark/runspecs/3-STEP-RUN
 python -m venv .venv && . .venv/bin/activate     # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-pip install anthropic                            # not yet declared in requirements.txt
+pip install -r ../../requirements.txt
 
 export ANTHROPIC_API_KEY=...
 python run_3s.py \
@@ -275,7 +275,6 @@ docs/specs/mvp/        MVP spec, M1 sealing brief, run-output contract
 datasets/              two golden units (public-domain 1826 opinions)
 runs/                  the recorded run and its audit log
 scripts/               corpus and unit builders (data not included)
-tests/                 runner and scoring tests
 ```
 
 ## Roadmap
