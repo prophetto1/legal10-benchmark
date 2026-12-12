@@ -9,7 +9,7 @@ Legal-10 is a benchmark built **on** public and licensed legal data. This reposi
 | `datasets/legal10_3step_v1/eus/eu__1826-018` | One early U.S. Reports opinion (DOE v. WINN, 24 U.S. 380) as `p1`, its research pack as `p2`, and the runner-only ground truth | Included |
 | `datasets/legal10_3step_v1/eus/eu__1826-028` | THE ANTELOPE, 24 U.S. 413, same structure | Included |
 | `runs/run_20260208_080028_154291/` | Audit log, candidate state, manifest, summary for the recorded run | Included |
-| `docs/fdq/`, `docs/specs/` | Question specifications and MVP specifications | Included, CC BY 4.0 |
+| `docs/specs/fdq/`, `docs/specs/` | Question specifications and MVP specifications | Included, CC BY 4.0 |
 
 U.S. Reports opinions from the 1820s are public-domain government edicts. The citation inventory, ranking labels and depth labels derived from them are reproduced only in the small form attached to these two units.
 

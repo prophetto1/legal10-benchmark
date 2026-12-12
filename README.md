@@ -110,7 +110,7 @@ The IRACs themselves were strong: `21/24` closed book, `24/24` open book, one ju
 Five commitments, each of which the code is either meeting or explicitly failing against:
 
 1. **Deterministic ground truth wherever the database can supply it.** Controlling authority, polarity, treatment, disposition, citing sets and inventory membership come from SCDB, the citation inventory and treatment edges — never from a model's opinion.
-2. **A judge only where judgement is irreducible.** IRAC quality is graded once, under a rubric written down in [`docs/fdq/post/`](docs/fdq/post/). Citation admissibility is a deterministic gate and is never the judge's job.
+2. **A judge only where judgement is irreducible.** IRAC quality is graded once, under a rubric written down in [`docs/specs/fdq/post/`](docs/specs/fdq/post/). Citation admissibility is a deterministic gate and is never the judge's job.
 3. **Fail closed.** A malformed answer must be rejected at the boundary, not carried forward. (Specified; not yet enforced — see [Status](#status).)
 4. **Ground truth is never staged.** Each step receives only the payloads `plan.json` admits to it. The scorer reads ground truth; the model never sees it.
 5. **Publish the defects.** Every scoring defect found in this repository is written into the README and the roadmap, because a benchmark that hides its own instrument error is not measuring anything.
@@ -186,7 +186,7 @@ The design rule: a judge never decides anything the database can decide. Where j
 | 9 | IRAC, closed | Reason to a conclusion from the anchor only | Judge, published rubric | **Implemented** |
 | 10 | IRAC, open | Same, with a research pack admitted | Judge + integrity gate | **Implemented** |
 
-Full derivations, SQL and edge cases: [`docs/fdq/`](docs/fdq/). Questions 2, 4, 5, 6, 7 and 8 are specified and unowned — that is the work this release exists to hand out.
+Full derivations, SQL and edge cases: [`docs/specs/fdq/`](docs/specs/fdq/). Questions 2, 4, 5, 6, 7 and 8 are specified and unowned — that is the work this release exists to hand out.
 
 ### From practitioner fear to diagnostic question
 
@@ -209,7 +209,7 @@ Full derivations, SQL and edge cases: [`docs/fdq/`](docs/fdq/). Questions 2, 4, 
 | IRAC scoring | Works | One judge call, four components per IRAC, totals computed by the runner |
 | Golden units | 2 of the corpus | `eu__1826-018`, `eu__1826-028`; both single-authority |
 | Recorded run | 1 | 2026-02-08; inputs and deterministic scores replay |
-| Q2, Q4–Q8 | Specified only | SQL and derivations in `docs/fdq/`; no instantiator, no scorer |
+| Q2, Q4–Q8 | Specified only | SQL and derivations in `docs/specs/fdq/`; no instantiator, no scorer |
 | Q3 CANARY | Undecided | Ground-truth method unresolved in its own spec |
 | Output-contract validation | Missing | A required `citations` field went missing and the step passed |
 | Out-of-scope citations | Reported, not failed | `invalid_count: 0` alongside six out-of-scope authorities |
@@ -270,8 +270,8 @@ Building units from corpus data is a separate, data-heavy lane: it needs SCDB, t
 
 ```
 runspecs/3-STEP-RUN/   runner, benchmark packet, scorers, runtime helpers
-docs/fdq/              ten question specifications + post-chain scoring
-docs/specs/            MVP spec, M1 sealing brief, run-output contract
+docs/specs/fdq/        ten question specifications + post-chain scoring
+docs/specs/mvp/        MVP spec, M1 sealing brief, run-output contract
 datasets/              two golden units (public-domain 1826 opinions)
 runs/                  the recorded run and its audit log
 scripts/               corpus and unit builders (data not included)
@@ -292,7 +292,7 @@ Definition of done per gate, plus the four decisions that block it (CANARY groun
 
 ## Contributing
 
-The most valuable contribution is **one question, implemented end to end**: an instantiator, a ground-truth writer, a scorer, a golden instance and a tamper test — following [`docs/fdq/00-TEMPLATE-v2.md`](docs/fdq/00-TEMPLATE-v2.md). One question per pull request.
+The most valuable contribution is **one question, implemented end to end**: an instantiator, a ground-truth writer, a scorer, a golden instance and a tamper test — following [`docs/specs/fdq/00-TEMPLATE-v2.md`](docs/specs/fdq/00-TEMPLATE-v2.md). One question per pull request.
 
 | Question | What a first implementation needs |
 |---|---|
@@ -309,7 +309,7 @@ Not accepted: corpus data, ranked-citation tables, licensed treatment data, or a
 
 ## Prior art
 
-This sits on a long tradition and is meant to extend it, not replace it. Stanford's **LegalBench** established task-diverse legal evaluation; **LexGLUE** and **CaseHOLD** established classification benchmarks over judgments and holdings; **MMLU**'s professional-law split made legal knowledge comparable across models. A newer family of hallucination suites checks whether a cited case exists. Legal-10's addition is the *authority* framing: existence is the floor, and treatment, polarity, scope and transitive reliance are the measurement. The question specifications in [`docs/fdq/`](docs/fdq/) are the contribution; if a better implementation exists, it should replace ours.
+This sits on a long tradition and is meant to extend it, not replace it. Stanford's **LegalBench** established task-diverse legal evaluation; **LexGLUE** and **CaseHOLD** established classification benchmarks over judgments and holdings; **MMLU**'s professional-law split made legal knowledge comparable across models. A newer family of hallucination suites checks whether a cited case exists. Legal-10's addition is the *authority* framing: existence is the floor, and treatment, polarity, scope and transitive reliance are the measurement. The question specifications in [`docs/specs/fdq/`](docs/specs/fdq/) are the contribution; if a better implementation exists, it should replace ours.
 
 ## FAQ
 
@@ -336,7 +336,7 @@ This sits on a long tradition and is meant to extend it, not replace it. Stanfor
 | **EU** | Evaluation unit — one anchor opinion, its research pack, its ground truth |
 | **p1 / p2** | Payloads: the anchor and the research pack. `p1` is staged first; `p2` is admitted only before the open-book question |
 | **RP** | Research pack — the ranked authority set built for an EU |
-| **FDQ** | Frame/diagnostic question — one of the ten; the specs live in `docs/fdq/` |
+| **FDQ** | Frame/diagnostic question — one of the ten; the specs live in `docs/specs/fdq/` |
 | **KA-SC** | Known authority, Supreme Court — question 1 |
 | **Inventory** | The set of citations admissible at a step; anything outside it is out of scope |
 | **Treatment** | How a later case used an earlier one — followed, distinguished, overruled |

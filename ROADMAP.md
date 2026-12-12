@@ -35,7 +35,7 @@ Gate: 20 units build twice with byte-identical output; one run per unit complete
 Work:
 
 1. Instantiate and score Q2 (C-NONEXIST1, with the fake-cite collision precheck), Q4 (FACT-EXTRACT), Q6 (VALIDATE-AUTH), Q5 (DISTINGUISH), Q8 (TRANSITIVE), Q7 (UNKNOWN-AUTH); Q3 (CANARY) last, after its ground-truth decision.
-2. Compile the ten-step benchmark packet from `docs/fdq/` and the AG10 baseline document.
+2. Compile the ten-step benchmark packet from `docs/specs/fdq/` and the AG10 baseline document.
 3. Run one unit through all ten questions plus judge and integrity; publish the artifact.
 
 Gate: a twelve-stage run directory with per-step records, audit hashes, deterministic scores for Q1 and Q2/Q4–Q8, judge scores for the IRACs, and no ground-truth leakage in staged bytes.

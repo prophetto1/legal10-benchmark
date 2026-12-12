@@ -12,7 +12,7 @@ Thanks for looking. This benchmark is deliberately specified before it is finish
 4. a **golden instance** — one unit with a hand-checked expected result;
 5. a **tamper test** — a deliberately corrupted input that must fail closed.
 
-Follow the question template in [`docs/fdq/00-TEMPLATE-v2.md`](docs/fdq/00-TEMPLATE-v2.md). One question per pull request. If the specification is ambiguous, open an issue first — ambiguity is a finding, not an obstacle.
+Follow the question template in [`docs/specs/fdq/00-TEMPLATE-v2.md`](docs/specs/fdq/00-TEMPLATE-v2.md). One question per pull request. If the specification is ambiguous, open an issue first — ambiguity is a finding, not an obstacle.
 
 ## Other useful contributions
 
