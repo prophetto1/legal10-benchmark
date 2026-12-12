@@ -19,7 +19,7 @@
   <a href="https://github.com/prophetto1/legal10-benchmark/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/prophetto1/legal10-benchmark?color=0b7285"></a>
   <a href="https://github.com/prophetto1/legal10-benchmark/issues"><img alt="Issues" src="https://img.shields.io/github/issues/prophetto1/legal10-benchmark"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-0b7285"></a>
-  <a href="https://jonwc.info"><img alt="Website: jonwc.info" src="https://img.shields.io/badge/website-jonwc.info-495057"></a>
+  <a href="https://legalchain.run"><img alt="Website: legalchain.run" src="https://img.shields.io/badge/website-legalchain.run-0b7285"></a>
 </p>
 
 <p align="center">
@@ -324,7 +324,7 @@ This sits on a long tradition and is meant to extend it, not replace it. Stanfor
 
 **Can I use this in a paper?** Yes — MIT for code, CC BY 4.0 for specs. Cite the repository and the underlying data. See [CITATION.cff](CITATION.cff).
 
-**Where is the website?** [jonwc.info](https://jonwc.info) — the dedicated Legal-10 page is in progress and will carry the results table, the chain diagram and submission details once v0.2 lands.
+**Where is the website?** [legalchain.run](https://legalchain.run) — the public benchmark surface, carrying the methodology, the technical baseline, the ten-question chain and the leaderboard. It is the showcase for AGChain, the authoring platform this benchmark runs on.
 
 **Is it legal advice?** No. It is a measurement instrument, and a score is not evidence of competence to practise law.
 
@@ -352,6 +352,6 @@ This sits on a long tradition and is meant to extend it, not replace it. Stanfor
 
 Code is [MIT](LICENSE). Specifications and documentation are CC BY 4.0. Third-party data — SCDB, Caselaw Access Project text and syllabi, and citator treatment edges — is **not** redistributed; see [DATA.md](DATA.md) and [NOTICE](NOTICE). The two included units contain public-domain 1826 opinions.
 
-Project page: [jonwc.info](https://jonwc.info). Repository: [prophetto1/legal10-benchmark](https://github.com/prophetto1/legal10-benchmark).
+Project page: [legalchain.run](https://legalchain.run). Repository: [prophetto1/legal10-benchmark](https://github.com/prophetto1/legal10-benchmark).
 
 <p align="center"><sub>Legal-10 is a research benchmark. It is not legal advice, and a score is not evidence of competence to practise law.</sub></p>
