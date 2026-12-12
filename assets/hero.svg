@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Legal-10: ten diagnostic questions, twelve deterministic stages">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f14"/>
+      <stop offset="55%" stop-color="#101820"/>
+      <stop offset="100%" stop-color="#0b0f14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#12435a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#12435a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d9480f"/>
+      <stop offset="60%" stop-color="#0b7285"/>
+      <stop offset="100%" stop-color="#0b7285" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="480" fill="url(#bg)"/>
+  <rect width="1280" height="480" fill="url(#glow)"/>
+
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="88" y="96" fill="#8ea3b5" font-size="20" letter-spacing="5">ADVERSARIAL LEGAL REASONING BENCHMARK</text>
+    <text x="84" y="204" fill="#f1f5f9" font-size="96" font-weight="700" letter-spacing="2">LEGAL-10</text>
+    <text x="88" y="262" fill="#c3d0dc" font-size="25">Ten diagnostic questions over real Supreme Court opinions.</text>
+    <text x="88" y="300" fill="#8ea3b5" font-size="21">Deterministic citation ground truth · one judge · a fail-closed integrity gate.</text>
+  </g>
+
+  <rect x="88" y="336" width="420" height="3" fill="url(#rule)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#6f889c">
+    <text x="88" y="386">SCDB · CAP · citation inventory</text>
+    <text x="88" y="414">MIT code · CC BY 4.0 specs · v0.1 research preview</text>
+  </g>
+
+  <!-- twelve-stage chain -->
+  <g transform="translate(648,150)">
+    <line x1="0" y1="0" x2="520" y2="0" stroke="#243444" stroke-width="2"/>
+    <g fill="#0b7285">
+      <circle cx="0" cy="0" r="7"/><circle cx="47" cy="0" r="7"/><circle cx="94" cy="0" r="7"/>
+      <circle cx="141" cy="0" r="7"/><circle cx="188" cy="0" r="7"/><circle cx="235" cy="0" r="7"/>
+      <circle cx="282" cy="0" r="7"/><circle cx="329" cy="0" r="7"/><circle cx="376" cy="0" r="7"/>
+      <circle cx="423" cy="0" r="7"/>
+    </g>
+    <g fill="#d9480f">
+      <circle cx="470" cy="0" r="7"/>
+      <circle cx="517" cy="0" r="7"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8ea3b5" text-anchor="middle">
+      <text x="0" y="32">1</text><text x="47" y="32">2</text><text x="94" y="32">3</text>
+      <text x="141" y="32">4</text><text x="188" y="32">5</text><text x="235" y="32">6</text>
+      <text x="282" y="32">7</text><text x="329" y="32">8</text><text x="376" y="32">9</text>
+      <text x="423" y="32">10</text>
+      <text x="470" y="32" fill="#d9480f">J</text>
+      <text x="517" y="32" fill="#d9480f">C</text>
+    </g>
+    <text x="0" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#6f889c">J · judge   C · citation integrity</text>
+  </g>
+</svg>

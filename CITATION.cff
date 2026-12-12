@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Legal-10, cite this repository. Also cite the Supreme Court Database and the Caselaw Access Project, which supply the underlying data."
+title: "Legal-10: an adversarial, deterministically scored legal-reasoning benchmark"
+abstract: "Legal-10 evaluates large language models on ten diagnostic questions over real Supreme Court opinions, including fake-citation refusal, treatment recognition, transitive authority and closed/open-book IRAC. Ground truth is derived deterministically from the Supreme Court Database, a citation inventory and citator edges; IRAC quality is graded by one judge under a published rubric and citation admissibility by a deterministic gate."
+authors:
+  - family-names: "Chung"
+    given-names: "Jon W."
+    affiliation: "Independent"
+version: "0.1.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/prophetto1/legal10-benchmark"
+keywords:
+  - legal reasoning
+  - benchmark
+  - large language models
+  - evaluation
+  - citation integrity
+  - hallucination
+  - Supreme Court
+type: software

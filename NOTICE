@@ -1,0 +1,31 @@
+Legal-10
+Copyright (c) 2026 Jon W. Chung
+
+This repository contains original code, specifications and two small evaluation
+units. It incorporates or derives from the following third-party work.
+
+1. Supreme Court Database (SCDB)
+   Washington University in St. Louis; Spaeth, Epstein, Martin, Segal, Ruger
+   and contributors. Used as an input to build evaluation units; not included
+   in this repository. Cite the database in any publication.
+
+2. Caselaw Access Project (CAP)
+   Harvard Law School Library Innovation Lab, https://case.law. Opinion text,
+   head matter and syllabi were used to build evidence packs; not included in
+   this repository. CAP's published terms govern that data.
+
+3. Citator treatment data
+   Treatment labels used to derive polarity and consistency ground truth come
+   from a licensed third-party citator and are not redistributed in any form.
+
+4. U.S. Reports opinions
+   The two included evaluation units contain opinions from 1826 (24 U.S. 380
+   and 24 U.S. 413), which are public-domain U.S. government edicts.
+
+5. Python dependencies
+   DuckDB (MIT), pyarrow (Apache-2.0), eyecite (MIT) and the provider SDKs used
+   by the runner are dependencies, not vendored code; their licences apply to
+   their own distributions.
+
+Specifications in docs/ are licensed CC BY 4.0. Code is licensed MIT; see
+LICENSE. Nothing in this NOTICE grants rights to third-party data.
